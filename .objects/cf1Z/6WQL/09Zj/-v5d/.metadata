@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Email Address",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-v5doZSBh0GkYqgtGz1k5g",
+  "Reference": "ztSK0tSqQEqwJneCkcZUWQ/-v5doZSBh0GkYqgtGz1k5g",
+  "ParentRef": "ztSK0tSqQEqwJneCkcZUWQ/09ZjEXj46Eaqc1tG7cu27g",
+  "Created": "2025-10-14T23:22:46.9326493Z",
+  "Updated": "2025-10-14T23:22:46.9326493Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

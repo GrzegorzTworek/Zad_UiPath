@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Generate a Random Name - Fake Name Gen",
+  "Type": "Screen",
+  "Id": "09ZjEXj46Eaqc1tG7cu27g",
+  "Reference": "ztSK0tSqQEqwJneCkcZUWQ/09ZjEXj46Eaqc1tG7cu27g",
+  "ParentRef": "ztSK0tSqQEqwJneCkcZUWQ/6WQLj-Be_EmEddle6P7xqA",
+  "Created": "2025-10-14T20:26:20.5037672Z",
+  "Updated": "2025-10-14T20:26:20.5037672Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

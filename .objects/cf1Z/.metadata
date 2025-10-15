@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Generate a Random Name - Fake Name Generator",
+  "Type": "App",
+  "Id": "cf1ZpnC7eU2EetXnzGGhGQ",
+  "Reference": "ztSK0tSqQEqwJneCkcZUWQ/cf1ZpnC7eU2EetXnzGGhGQ",
+  "Created": "2025-10-14T20:26:20.4611618Z",
+  "Updated": "2025-10-14T20:26:20.4611618Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

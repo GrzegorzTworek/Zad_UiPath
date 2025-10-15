@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CG_oUNAf9U6M80JTHA_6vQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="fakenamegenerator.com" CVScreenId="3aab927e-f7c4-42f4-84e6-686e16a6103b" CvElementArea="692, 425, 202, 28" CvType="InputBox" DesignTimeRectangle="693, 426, 200, 25" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='n' tag='SELECT' type='' class='' aaname='Name set' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c7c2855e-8d25-4823-8557-1a2012fdac7b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Generate a Random Name - Fake Name Generator' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3aab927e-f7c4-42f4-84e6-686e16a6103b" CvTextArea="617, 429, 68, 13" CvTextArgument="Name set" CvType="Text" DesignTimeRectangle="618, 427, 66, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Name set' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Name set' /&gt;" Guid="006f84bb-e020-4a1f-bf3b-30e8c0977353" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9ef23c6e965715ee4b01e9f4d8782c57.png" xmlns="">0JV2a1cSO4EWpb2mSWcwTFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

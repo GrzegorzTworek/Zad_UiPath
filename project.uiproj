@@ -1,0 +1,6 @@
+{
+  "Name": "Zadanie_UiPath",
+  "ProjectType": "Process",
+  "Description": "Zadanie UiPath",
+  "MainFile": "Main.xaml"
+}

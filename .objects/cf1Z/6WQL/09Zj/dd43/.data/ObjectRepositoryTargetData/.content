@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hEtlwzNffUaZSh-fNTl9FQ" Reference="ztSK0tSqQEqwJneCkcZUWQ/dd43uxcliUi5pSZknW_mTw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="fakenamegenerator.com" CVScreenId="802ff46e-2a34-42e6-ae1a-b188de2a19ae" CvElementArea="691, 491, 74, 26" CvTextArea="698, 497, 61, 13" CvTextArgument="Generate" CvType="Button" DesignTimeRectangle="693, 492, 71, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='genbtn' tag='INPUT' /&gt;" Guid="be205a4d-ecd2-4066-a10c-88720afdab33" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Generate a Random Name - Fake Name Generator' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="78d2bef6-aca8-4585-a25a-e884e73e6433" CvTextArea="776, 494, 114, 17" CvTextArgument="Advanced Options" CvType="Text" DesignTimeRectangle="778, 493, 111, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='options' tag='A' type='' class='' aaname='Advanced Options' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Advanced Options' /&gt;" Guid="cecef8f6-5172-42ad-86af-0c87d1da41ad" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f6c8f31dd84276a76ea3e7d7c0020d23.png" xmlns="">00ZG-z_lqMkeQlrWCOUCIMA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

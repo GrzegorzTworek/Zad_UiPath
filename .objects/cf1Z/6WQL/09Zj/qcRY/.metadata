@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Lyle A. Smith",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "qcRYmYvgNEGAype4mbrQUg",
+  "Reference": "ztSK0tSqQEqwJneCkcZUWQ/qcRYmYvgNEGAype4mbrQUg",
+  "ParentRef": "ztSK0tSqQEqwJneCkcZUWQ/09ZjEXj46Eaqc1tG7cu27g",
+  "Created": "2025-10-14T23:07:23.5008271Z",
+  "Updated": "2025-10-14T23:07:23.5008271Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

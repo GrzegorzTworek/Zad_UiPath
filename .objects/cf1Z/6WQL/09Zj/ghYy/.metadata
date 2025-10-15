@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Gender",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "ghYyxe5VJEyr49zMsjQF1g",
+  "Reference": "ztSK0tSqQEqwJneCkcZUWQ/ghYyxe5VJEyr49zMsjQF1g",
+  "ParentRef": "ztSK0tSqQEqwJneCkcZUWQ/09ZjEXj46Eaqc1tG7cu27g",
+  "Created": "2025-10-14T21:11:40.210079Z",
+  "Updated": "2025-10-14T21:11:40.210079Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
